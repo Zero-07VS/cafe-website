@@ -97,5 +97,5 @@
 
 /* Light mode default body bg */
 body {
-  --bg-body: var(--bg-light);
+  --bg-body: var(--bg-dark);
 }
